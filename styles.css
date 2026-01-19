@@ -1,0 +1,200 @@
+.option.selected {
+  border: 15px solid #B3BFFF;
+  background-color: #DD7BDF;
+}
+.option.selected:hover {
+  background-color: #DD7BDF;
+  transform: none;
+}
+
+.option:hover {
+  background-color: #FFAAB8;
+}
+
+
+
+#options-wrapper {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 100px;
+  justify-content: center;
+  height: 300px;
+  width: 95%;
+  max-width: 700px;
+  margin: 20px auto;
+  margin-top: 75px;
+}
+
+body {
+  background-color: #FFF58A;
+}
+
+.option {
+  font-size: 20px;
+  border-radius: 40px;
+  font-family: "VC", 'Gravitas One', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  transition: background-color 0.6s ease;
+}
+
+#quiz-container {
+  align-items: center;
+  justify-content: center;
+}
+
+#question {
+  font-size: 35px;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 50px;
+  font-family: 'ChangaOne-Regular', 'Gravitas One', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+@font-face {
+  font-family: "ChangaOne-Regular";
+  src: url("fonts/ChangaOne-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "VC";
+  src: url("fonts/VC.otf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+#next-btn, #restart-btn {
+  font-family: "VC", 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 20px;
+  border-radius: 30px;
+  padding: 10px 20px;
+  margin: 20px auto;
+  cursor: pointer;
+  background-color: #FFBBE1;
+  border: none;
+  text-align: center;
+  display: block;
+}
+
+#start-btn{
+  font-family: "VC",'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 20px;
+  border-radius: 30px;
+  padding: 10px 20px;
+  margin: 20px auto;
+  cursor: pointer;
+  background-color: #DD7BDF;
+  border: none;
+  text-align: center;
+  display: block;
+  margin-top: 50px;
+  height: 80px;
+  width: 250px;
+  background: linear-gradient(90deg, #DD7BDF, #FFBBE1);
+  background-size: 200% 200%;
+  background-position: left center;
+  transition: background-position 0.5s ease;
+  border: black 3px solid;
+
+}
+
+#intro{
+  font-size: 25px;
+  text-align: center;
+  margin-top: 120px;
+  z-index: 10;
+  position: relative;
+  font-family: 'VC';
+}
+
+#start-screen {
+  margin-top: 100px;
+  min-height: 100vh;        
+  display: flex;            
+  align-items: center;        
+  justify-content: center;    
+  text-align: center;
+  z-index: 2;
+  position: relative;
+  
+}
+
+#heading{
+  font-size: 75px;
+  margin-top: 200px;
+  z-index: 10;
+  position: relative;
+  color: #DD7BDF;
+  font-family: 'ChangaOne-Regular', 'Gravitas One', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  -webkit-text-stroke: 2px black;
+}
+
+#start-btn:hover{
+  background-color: #FFBBE1;
+  background-position: right center;
+}
+
+#next-btn:hover, #restart-btn:hover {
+  background-color: #FF99C2;
+}
+
+
+
+
+#leaves-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none; 
+  overflow: hidden;
+  z-index: 0;
+}
+
+.leaf {
+  position: absolute;
+  top: -50px;
+  font-size: 20px;
+  opacity: 0.8;
+  animation-name: fall;
+  animation-timing-function: linear;
+}
+
+@keyframes fall {
+  0% {
+    transform: translateY(0) rotate(0deg);
+  }
+  100% {
+    transform: translateY(110vh) rotate(360deg);
+  }
+}
+
+#tree-image {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  height: 60vh;    
+  width: auto;      
+
+  pointer-events: none;
+  z-index: 1; 
+  max-width: 40vw;
+  border-radius: 40px;
+}
+
+#tree-right-image {
+  position: fixed;
+  right: 0;
+  top: 0;
+
+  height: 60vh;    
+  width: auto;       
+
+  pointer-events: none;
+  z-index: 1; 
+  max-width: 40vw;
+  border-radius: 40px;
+}
+
